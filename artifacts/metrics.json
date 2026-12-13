@@ -1,0 +1,169 @@
+{
+  "track": "nlp",
+  "model": "jhu-clsp/mmBERT-base",
+  "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82",
+  "dataset": "Babelscape/multinerd",
+  "classes": [
+    "ANIM",
+    "BIO",
+    "CEL",
+    "DIS",
+    "EVE",
+    "FOOD",
+    "INST",
+    "LOC",
+    "MEDIA",
+    "MYTH",
+    "ORG",
+    "PER",
+    "PLANT",
+    "TIME",
+    "VEHI"
+  ],
+  "n_train": 322880,
+  "n_val": 40360,
+  "n_test": 40554,
+  "params_total": 307554079,
+  "baseline": {
+    "majority": {
+      "f1_micro": 0.5261574407476755,
+      "f1_macro": 0.41985800798959677,
+      "precision": 0.508829219221543,
+      "recall": 0.5447075001242565
+    },
+    "random_head": {
+      "f1_micro": 0.00716259993461527,
+      "f1_macro": 0.005537243540950311,
+      "precision": 0.003870610263541448,
+      "recall": 0.047913318643450026
+    }
+  },
+  "final": {
+    "f1_micro": 0.9440369464819341,
+    "f1_macro": 0.8202059425592808,
+    "precision": 0.9505248401545457,
+    "recall": 0.9376370197983068,
+    "token_f1": 0.9588664190397579,
+    "per_type": {
+      "ANIM": {
+        "precision": 0.7377105534547954,
+        "recall": 0.6723057644110275,
+        "f1-score": 0.7034912309457466,
+        "support": 3192
+      },
+      "BIO": {
+        "precision": 0.7777777777777778,
+        "recall": 0.5,
+        "f1-score": 0.6086956521739131,
+        "support": 14
+      },
+      "CEL": {
+        "precision": 0.7865168539325843,
+        "recall": 0.813953488372093,
+        "f1-score": 0.8,
+        "support": 258
+      },
+      "DIS": {
+        "precision": 0.7842884739214424,
+        "recall": 0.7040462427745665,
+        "f1-score": 0.7420042643923243,
+        "support": 1730
+      },
+      "EVE": {
+        "precision": 0.915466499686913,
+        "recall": 0.9618421052631579,
+        "f1-score": 0.9380814886108438,
+        "support": 1520
+      },
+      "FOOD": {
+        "precision": 0.7618048268625394,
+        "recall": 0.6313043478260869,
+        "f1-score": 0.6904422253922967,
+        "support": 1150
+      },
+      "INST": {
+        "precision": 0.8414634146341463,
+        "recall": 0.7840909090909091,
+        "f1-score": 0.8117647058823529,
+        "support": 88
+      },
+      "LOC": {
+        "precision": 0.9901529436413158,
+        "recall": 0.9910249958060728,
+        "f1-score": 0.9905887777987382,
+        "support": 23844
+      },
+      "MEDIA": {
+        "precision": 0.9365895458440445,
+        "recall": 0.9070539419087137,
+        "f1-score": 0.9215851602023608,
+        "support": 1205
+      },
+      "MYTH": {
+        "precision": 0.7964601769911505,
+        "recall": 0.8294930875576036,
+        "f1-score": 0.8126410835214447,
+        "support": 217
+      },
+      "ORG": {
+        "precision": 0.9712295578437311,
+        "recall": 0.973145197997269,
+        "f1-score": 0.9721864342553997,
+        "support": 6591
+      },
+      "PER": {
+        "precision": 0.9935598626104023,
+        "recall": 0.9924641588040681,
+        "f1-score": 0.9930117084533807,
+        "support": 16322
+      },
+      "PLANT": {
+        "precision": 0.7193852255825484,
+        "recall": 0.7088422081094284,
+        "f1-score": 0.7140748031496064,
+        "support": 2047
+      },
+      "TIME": {
+        "precision": 0.8453237410071942,
+        "recall": 0.6959526159921027,
+        "f1-score": 0.7634001082837032,
+        "support": 1013
+      },
+      "VEHI": {
+        "precision": 0.8411214953271028,
+        "recall": 0.8411214953271028,
+        "f1-score": 0.8411214953271028,
+        "support": 107
+      }
+    }
+  },
+  "ablation": {
+    "setting": "freeze",
+    "main": {
+      "f1_micro": 0.930872646047535,
+      "f1_macro": 0.8329789259033386,
+      "precision": 0.9401933281508771,
+      "recall": 0.9217349525340048,
+      "train_time_sec": 2958.606932926923,
+      "trainable_params": 307554079
+    },
+    "variant": {
+      "f1_micro": 0.8062883026911805,
+      "f1_macro": 0.5274225690791309,
+      "precision": 0.8104859634732243,
+      "recall": 0.8021338988386156,
+      "train_time_sec": 1175.0705392323434,
+      "trainable_params": 614431
+    }
+  },
+  "errors": {
+    "correct": 55635,
+    "boundary": 755,
+    "type": 583,
+    "missed": 3386,
+    "spurious": 2088
+  },
+  "device": "NVIDIA RTX 6000 Ada Generation",
+  "train_time_sec": 2958.606932926923,
+  "fast_mode": false
+}
